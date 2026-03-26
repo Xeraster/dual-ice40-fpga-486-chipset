@@ -1,0 +1,1152 @@
+$date
+	Tue Mar 10 16:21:20 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module tb $end
+$var wire 1 ! IOREQ $end
+$var wire 1 " MREQ $end
+$var wire 1 # RD $end
+$var wire 1 $ WE $end
+$var wire 1 % cfcard_en $end
+$var wire 1 & cpld1_reg0 $end
+$var wire 1 ' cpld1_reg1 $end
+$var wire 1 ( dram_en $end
+$var wire 1 ) v9958_en $end
+$var wire 1 * vgamap_en $end
+$var wire 1 + valid_bus $end
+$var wire 9 , tstates [8:0] $end
+$var wire 1 - sram_en $end
+$var wire 1 . sram_active $end
+$var wire 1 / rtc_en $end
+$var wire 1 0 rom_en $end
+$var wire 1 1 lcd_en $end
+$var wire 1 2 lcd_active $end
+$var wire 1 3 kbd_en $end
+$var wire 1 4 isabus_en $end
+$var wire 1 5 interrupt_vector $end
+$var wire 1 6 TE3 $end
+$var wire 1 7 TE2 $end
+$var wire 1 8 TE1 $end
+$var wire 1 9 TE0 $end
+$var wire 1 : SYSTEM_RESET $end
+$var wire 1 ; SMEMW $end
+$var wire 1 < SMEMR $end
+$var wire 1 = RDY $end
+$var wire 1 > PIT_en $end
+$var wire 1 ? PIC1_en $end
+$var wire 1 @ PIC0_en $end
+$var wire 1 A MEMW $end
+$var wire 1 B MEMR $end
+$var wire 1 C IOW $end
+$var wire 1 D IOR $end
+$var wire 1 E INTA $end
+$var wire 1 F HALT $end
+$var wire 1 G A01 $end
+$var wire 1 H A00 $end
+$var reg 1 I ADS $end
+$var reg 1 J BE0 $end
+$var reg 1 K BE1 $end
+$var reg 1 L BE2 $end
+$var reg 1 M BE3 $end
+$var reg 1 N BS16 $end
+$var reg 1 O BS8 $end
+$var reg 1 P BUSCLK $end
+$var reg 1 Q DC $end
+$var reg 1 R MIO $end
+$var reg 1 S RESET $end
+$var reg 1 T SLOT_RDY $end
+$var reg 1 U WR $end
+$var reg 32 V addressBus [31:0] $end
+$var reg 1 W cfcardreadadjust $end
+$var reg 1 X v9958adjust $end
+$scope module adc $end
+$var wire 1 I ADS $end
+$var wire 1 Q DC $end
+$var wire 1 R MIO $end
+$var wire 1 @ PIC0_en $end
+$var wire 1 ? PIC1_en $end
+$var wire 1 > PIT_en $end
+$var wire 1 < SMEMR $end
+$var wire 1 ; SMEMW $end
+$var wire 1 U WR $end
+$var wire 32 Y addressBus [31:0] $end
+$var wire 1 P clock $end
+$var wire 1 & cpld1_reg0_en $end
+$var wire 1 ' cpld1_reg1_en $end
+$var wire 1 ( dram0_en $end
+$var wire 1 5 interrupt_vector $end
+$var wire 1 4 isabus_en $end
+$var wire 1 3 kbd_en $end
+$var wire 1 2 lcd_active $end
+$var wire 1 0 rom_en $end
+$var wire 1 / rtc_en $end
+$var wire 1 . sram_en $end
+$var wire 1 * vgamap_en $end
+$var wire 1 + valid_bus $end
+$upscope $end
+$scope module bta $end
+$var wire 1 I ADS $end
+$var wire 1 P CPU_CLK $end
+$var wire 1 J b0 $end
+$var wire 1 K b1 $end
+$var wire 1 L b2 $end
+$var wire 1 M b3 $end
+$var reg 1 G a0 $end
+$var reg 1 H a1 $end
+$upscope $end
+$scope module mc $end
+$var wire 1 I ADS $end
+$var wire 1 P BCLK $end
+$var wire 1 Q DC $end
+$var wire 1 R MIO $end
+$var wire 1 U WR $end
+$var wire 1 Z reserved $end
+$var wire 1 [ memw_i $end
+$var wire 1 \ memr_i2 $end
+$var wire 1 ] memr_i1 $end
+$var wire 1 ^ iow_i $end
+$var wire 1 _ ior_i $end
+$var wire 1 ` inta_i $end
+$var wire 1 a halt_placeholder $end
+$var wire 1 b WR_L $end
+$var wire 1 c MIO_L $end
+$var wire 1 d DC_L $end
+$var reg 1 F HALT $end
+$var reg 1 E INTA $end
+$var reg 1 D IOR $end
+$var reg 1 C IOW $end
+$var reg 1 B MEMR $end
+$var reg 1 A MEMW $end
+$var reg 3 e counter [2:0] $end
+$scope module d3lctrl $end
+$var wire 1 I G $end
+$var wire 1 U d0 $end
+$var wire 1 Q d1 $end
+$var wire 1 R d2 $end
+$var wire 1 c q2 $end
+$var wire 1 d q1 $end
+$var wire 1 b q0 $end
+$var wire 1 f dummy2 $end
+$var wire 1 g dummy1 $end
+$var wire 1 h dummy0 $end
+$scope module dl0 $end
+$var wire 1 U D $end
+$var wire 1 i D1 $end
+$var wire 1 j Dn $end
+$var wire 1 k Dn1 $end
+$var wire 1 I G $end
+$var wire 1 b Q $end
+$var wire 1 h Qn $end
+$upscope $end
+$scope module dl1 $end
+$var wire 1 Q D $end
+$var wire 1 l D1 $end
+$var wire 1 m Dn $end
+$var wire 1 n Dn1 $end
+$var wire 1 I G $end
+$var wire 1 d Q $end
+$var wire 1 g Qn $end
+$upscope $end
+$scope module dl2 $end
+$var wire 1 R D $end
+$var wire 1 o D1 $end
+$var wire 1 p Dn $end
+$var wire 1 q Dn1 $end
+$var wire 1 I G $end
+$var wire 1 c Q $end
+$var wire 1 f Qn $end
+$upscope $end
+$upscope $end
+$scope module m1 $end
+$var wire 1 R a $end
+$var wire 1 Q b $end
+$var wire 1 U c $end
+$var reg 1 ` o0 $end
+$var reg 1 a o1 $end
+$var reg 1 _ o2 $end
+$var reg 1 ^ o3 $end
+$var reg 1 ] o4 $end
+$var reg 1 Z o5 $end
+$var reg 1 \ o6 $end
+$var reg 1 [ o7 $end
+$upscope $end
+$upscope $end
+$scope module mr $end
+$var wire 1 P CPU_CLK $end
+$var wire 1 S FPGA_RESET $end
+$var wire 1 : SYSTEM_RESET $end
+$var reg 1 r SYSTEM_RESET_i $end
+$var reg 19 s count [18:0] $end
+$upscope $end
+$scope module teb $end
+$var wire 1 H A00 $end
+$var wire 1 G A01 $end
+$var wire 1 J BE0 $end
+$var wire 1 K BE1 $end
+$var wire 1 L BE2 $end
+$var wire 1 M BE3 $end
+$var wire 1 N BS16 $end
+$var wire 1 O BS8 $end
+$var wire 1 t AE3 $end
+$var wire 1 u AE2 $end
+$var wire 1 v AE1 $end
+$var wire 1 w AE0 $end
+$var reg 1 9 TE0 $end
+$var reg 1 8 TE1 $end
+$var reg 1 7 TE2 $end
+$var reg 1 6 TE3 $end
+$scope module d1 $end
+$var wire 1 H a0 $end
+$var wire 1 G a1 $end
+$var wire 1 x en $end
+$var reg 1 w d0 $end
+$var reg 1 v d1 $end
+$var reg 1 u d2 $end
+$var reg 1 t d3 $end
+$upscope $end
+$upscope $end
+$scope module wsc $end
+$var wire 1 I ADS $end
+$var wire 1 = RDY $end
+$var wire 1 U WR $end
+$var wire 1 P clock $end
+$var wire 1 3 kbd_en $end
+$var wire 1 2 lcd_active $end
+$var wire 1 1 lcd_en $end
+$var wire 1 0 rom_en $end
+$var wire 1 . sram_active $end
+$var wire 1 - sram_en $end
+$var wire 9 y tstates [8:0] $end
+$var wire 1 + valid_bus $end
+$var reg 5 z cfcardcounter [4:0] $end
+$var reg 1 { iRDY $end
+$var reg 1 + ivalid_bus $end
+$var reg 5 | kbdcounter [4:0] $end
+$var reg 1 } lcd_en_i $end
+$var reg 5 ~ lcdcounter [4:0] $end
+$var reg 5 !" romcounter [4:0] $end
+$var reg 5 "" sramcounter [4:0] $end
+$var reg 9 #" tcycles [8:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+bx #"
+bx ""
+bx !"
+bx ~
+x}
+bx |
+x{
+bx z
+bx y
+1x
+xw
+xv
+xu
+xt
+b0 s
+xr
+xq
+xp
+xo
+xn
+xm
+xl
+xk
+xj
+xi
+xh
+xg
+xf
+bx e
+xd
+xc
+xb
+xa
+x`
+x_
+x^
+x]
+x\
+x[
+xZ
+bx Y
+xX
+xW
+bx V
+xU
+xT
+xS
+xR
+xQ
+xP
+xO
+xN
+xM
+xL
+xK
+xJ
+xI
+xH
+xG
+xF
+xE
+xD
+xC
+xB
+xA
+x@
+x?
+x>
+x=
+x<
+x;
+x:
+x9
+x8
+x7
+x6
+x5
+x4
+x3
+x2
+x1
+x0
+x/
+x.
+x-
+bx ,
+x+
+z*
+z)
+1(
+z'
+z&
+z%
+x$
+x#
+1"
+x!
+$end
+#10
+16
+17
+18
+09
+0t
+0u
+0v
+1w
+0H
+0G
+0:
+0r
+b1 s
+01
+0}
+0X
+0W
+1$
+14
+1#
+1>
+1@
+1?
+1/
+1<
+0;
+1!
+10
+02
+13
+1b
+1d
+1c
+0k
+0q
+0n
+0F
+0E
+0A
+1B
+1C
+1D
+15
+0h
+0g
+0f
+0j
+0p
+0m
+1[
+0\
+0Z
+0]
+0^
+0_
+0a
+0`
+1i
+1l
+1o
+1U
+1R
+1Q
+1M
+1L
+1K
+0J
+1P
+1S
+b10000001110100000 V
+b10000001110100000 Y
+1I
+0T
+0O
+1N
+#20
+0S
+0P
+#30
+b10 s
+1P
+#40
+0P
+#50
+b11 s
+1S
+1P
+#60
+1=
+1{
+1-
+1.
+1;
+05
+1A
+0i
+0l
+0o
+0I
+0P
+#70
+1+
+b0 ,
+b0 y
+b0 #"
+b0 z
+b0 ""
+b0 !"
+b0 |
+b0 ~
+b0 e
+b100 s
+1P
+#80
+0-
+0.
+0;
+15
+0A
+1i
+1l
+1o
+1I
+0P
+#90
+b101 s
+b1 e
+b1 ,
+b1 y
+b1 #"
+1P
+#100
+0P
+#110
+b10 ,
+b10 y
+b10 #"
+b10 e
+b110 s
+1P
+#120
+0P
+#130
+b111 s
+b11 e
+b11 ,
+b11 y
+b11 #"
+1P
+#140
+0P
+#150
+b100 ,
+b100 y
+b100 #"
+b1000 s
+1P
+#160
+1-
+1.
+1;
+05
+1A
+0i
+0l
+0o
+b1010000000000000 V
+b1010000000000000 Y
+0M
+0L
+0K
+0I
+0P
+#170
+b1001 s
+b0 e
+b0 ,
+b0 y
+b0 #"
+1P
+#180
+0-
+0.
+0;
+15
+0A
+1i
+1l
+1o
+1I
+0P
+#190
+b1 ,
+b1 y
+b1 #"
+b1 e
+b1010 s
+1P
+#200
+0P
+#210
+b1011 s
+b10 e
+b10 ,
+b10 y
+b10 #"
+1P
+#220
+08
+19
+1v
+0w
+1H
+1-
+1.
+1;
+05
+1A
+0i
+0l
+0o
+b1010000000000001 V
+b1010000000000001 Y
+1J
+0I
+0P
+#230
+b0 ,
+b0 y
+b0 #"
+b0 e
+b1100 s
+1P
+#240
+0-
+0.
+0;
+15
+0A
+1i
+1l
+1o
+1I
+0P
+#250
+b1101 s
+b1 e
+b1 ,
+b1 y
+b1 #"
+1P
+#260
+0P
+#270
+b10 ,
+b10 y
+b10 #"
+b10 e
+b1110 s
+1P
+#280
+0P
+#290
+07
+18
+1u
+0v
+0H
+1G
+04
+0!
+1-
+1.
+1;
+1p
+0[
+1^
+05
+1A
+0i
+0l
+0o
+b1010000000000010 V
+b1010000000000010 Y
+1K
+0R
+0I
+#300
+b1111 s
+b0 e
+b0 ,
+b0 y
+b0 #"
+1P
+#310
+1f
+0c
+12
+0C
+1i
+1l
+1q
+1I
+0P
+#320
+b1 ,
+b1 y
+b1 #"
+b1 e
+b10000 s
+1P
+#330
+0P
+#340
+b10001 s
+b10 e
+b10 ,
+b10 y
+b10 #"
+1P
+#350
+0P
+#360
+b11 ,
+b11 y
+b11 #"
+b11 e
+b10010 s
+1P
+#370
+0P
+#380
+b10011 s
+b100 ,
+b100 y
+b100 #"
+11
+1}
+1P
+#390
+0P
+#400
+b101 ,
+b101 y
+b101 #"
+b10100 s
+1P
+#410
+0P
+#420
+b10101 s
+b110 ,
+b110 y
+b110 #"
+1P
+#430
+0P
+#440
+b111 ,
+b111 y
+b111 #"
+b10110 s
+1P
+#450
+0P
+#460
+b10111 s
+b1000 ,
+b1000 y
+b1000 #"
+1P
+#470
+0P
+#480
+b1001 ,
+b1001 y
+b1001 #"
+b11000 s
+1P
+#490
+0P
+#500
+b11001 s
+b1010 ,
+b1010 y
+b1010 #"
+1P
+#510
+0P
+#520
+b1011 ,
+b1011 y
+b1011 #"
+b11010 s
+1P
+#530
+0P
+#540
+b11011 s
+b1100 ,
+b1100 y
+b1100 #"
+1P
+#550
+0P
+#560
+b1101 ,
+b1101 y
+b1101 #"
+b11100 s
+1P
+#570
+0P
+#580
+b11101 s
+b1110 ,
+b1110 y
+b1110 #"
+01
+0}
+1P
+#590
+0P
+#600
+b1111 ,
+b1111 y
+b1111 #"
+b11110 s
+1P
+#610
+0=
+0{
+0P
+#620
+1!
+b11111 s
+0+
+1P
+#630
+0P
+#640
+b100000 s
+1P
+#650
+0P
+#660
+06
+17
+1t
+0u
+1H
+1=
+1{
+02
+1C
+0i
+0l
+0q
+b1010000000000011 V
+b1010000000000011 Y
+1L
+0I
+#670
+0!
+b100001 s
+b0 e
+1+
+b0 ,
+b0 y
+b0 #"
+1P
+#680
+12
+0C
+1i
+1l
+1q
+1I
+0P
+#690
+b1 ,
+b1 y
+b1 #"
+b1 e
+b100010 s
+1P
+#700
+0P
+#710
+b100011 s
+b10 e
+b10 ,
+b10 y
+b10 #"
+1P
+#720
+0P
+#730
+b11 ,
+b11 y
+b11 #"
+b11 e
+b100100 s
+1P
+#740
+02
+1C
+0i
+0l
+0q
+0I
+0P
+#750
+b100101 s
+b0 e
+b0 ,
+b0 y
+b0 #"
+1P
+#760
+12
+0C
+1i
+1l
+1q
+1I
+0P
+#770
+b1 ,
+b1 y
+b1 #"
+b1 e
+b100110 s
+1P
+#780
+0P
+#790
+b100111 s
+b10 e
+b10 ,
+b10 y
+b10 #"
+1P
+#800
+0P
+#810
+b11 ,
+b11 y
+b11 #"
+b11 e
+b101000 s
+1P
+#820
+02
+1C
+0i
+0l
+0q
+b1100100 V
+b1100100 Y
+0I
+0P
+#830
+b101001 s
+b0 e
+b0 ,
+b0 y
+b0 #"
+1P
+#840
+03
+0C
+1i
+1l
+1q
+1I
+0P
+#850
+b1 ,
+b1 y
+b1 #"
+b1 e
+b101010 s
+1P
+#860
+0P
+#870
+b101011 s
+b10 e
+b10 ,
+b10 y
+b10 #"
+1T
+1P
+#880
+0P
+#890
+b11 ,
+b11 y
+b11 #"
+b11 e
+b101100 s
+1P
+#900
+0P
+#910
+b101101 s
+b100 ,
+b100 y
+b100 #"
+1P
+#920
+0P
+#930
+b101 ,
+b101 y
+b101 #"
+b101110 s
+1P
+#940
+0P
+#950
+b101111 s
+b110 ,
+b110 y
+b110 #"
+1P
+#960
+0P
+#970
+b111 ,
+b111 y
+b111 #"
+b110000 s
+1P
+#980
+0=
+0{
+0P
+#990
+1!
+b110001 s
+0+
+1P
+#1000
+0P
+#1010
+b110010 s
+1P
+#1020
+0P
+#1030
+b110011 s
+1P
+#1040
+0P
+#1050
+b110100 s
+1P
+#1060
+0P
+#1070
+b110101 s
+1P
+#1080
+0P
+#1090
+b110110 s
+1P
+#1100
+0P
+#1110
+b110111 s
+1P
+#1120
+0P
+#1130
+b111000 s
+1P
+#1140
+0P
+#1150
+b111001 s
+1P
+#1160
+0P
+#1170
+b111010 s
+1P
+#1180
+0P
+#1190
+b111011 s
+1P
+#1200
+0P
+#1210
+b111100 s
+1P
+#1220
+0P
+#1230
+b111101 s
+1P
+#1240
+0P
+#1250
+b111110 s
+1P
+#1260
+0P
+#1270
+b111111 s
+1P
+#1280
+0P
+#1290
+b1000000 s
+1P
+#1300
+0P
+#1310
+b1000001 s
+1P
+#1320
+0P
+#1330
+b1000010 s
+1P
+#1340
+0P
+#1350
+b1000011 s
+1P
+#1360
+0P
+#1370
+b1000100 s
+1P
+#1380
+0P
+#1390
+b1000101 s
+1P
+#1400
+0P
+#1410
+b1000110 s
+1P
+#1420
+0P
+#1430
+b1000111 s
+1P
+#1440
+0P
+#1450
+b1001000 s
+1P
+#1460
+0P
+#1470
+b1001001 s
+1P
+#1480
+0P
+#1490
+b1001010 s
+1P
+#1500
+0P
+#1510
+b1001011 s
+1P
+#1520
+0P
+#1530
+b1001100 s
+1P
+#1540
+0P
+#1550
+b1001101 s
+1P
+#1560
+0P
+#1570
+b1001110 s
+1P
+#1580
+0P
+#1590
+b1001111 s
+1P
+#1600
+0P
+#1610
+b1010000 s
+1P
+#1620
+0P
+#1630
+b1010001 s
+1P
+#1640
+0P
+#1650
+b1010010 s
+1P
+#1660
+0P
